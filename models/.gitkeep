@@ -1,0 +1,8 @@
+# Bu dizin eğitilmiş modelleri içerir
+# .gitignore'da *.joblib dosyaları ignore edilmiştir
+# Model dosyaları şu formatta olmalıdır:
+# - naive_bayes_model.joblib
+# - random_forest_model.joblib
+# - svm_model.joblib
+# - tfidf_vectorizer.joblib
+
